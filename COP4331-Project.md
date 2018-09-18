@@ -1,0 +1,18 @@
+# Vision
+This Project is brought to you by the combined efforts of Andres, Felix, Neysha, and Vivianna.
+
+The purpose of this project is to create a device that can communicate using light signals wirelessly at a distance. The device will be marketed for military applications because light/laser communication is much harder to detect or intefere with and this device would allow for communications to continue even when radio silence is necessary. This device eliminates the risks of radio communications that modern advosaries can detect, jam, hack, or triangulate to discover the position of allied forces. The device will be using technology similar to the pentagon's current TALON project. TALON or Tactical Line-of-Sight Communications Network, is a device that can send signals up to 45 miles. Our vision for this project to to have a device that is more portable and useful for troop-to-troop communications.
+
+# Sprint 1
+- [User Stories](https://docs.google.com/document/d/1XNZIGA8Y0N9_wBHoouKlMSOtrS_yx-BXC4sOmEWHtNQ/edit)
+
+- [Product Backlog, Sprint Backlog, Burndown Chart](https://docs.google.com/spreadsheets/d/1rET_vsWB_XbuD6r-JmnVLcRb3BhbFYk5NgHHhY_IkeU/edit#gid=1087058270) 
+
+- [Design Documents](https://docs.google.com/spreadsheets/d/1jqjou5DTnLkL2ovpxtRFCv5KCFpTWw_sCjfMsjTmIUs/edit#gid=2124383652)
+
+- [Code](https://github.com/AFNV/COP4331_Project/blob/master/morseCode.c)
+
+- [Test](https://github.com/AFNV/COP4331_Project/blob/master/Test/Morse%20Code%20Alphabet)
+
+# Sprint 2
+# Sprint 3
