@@ -8,7 +8,7 @@ The purpose of this project is to create a device that can communicate using lig
 
 - [User Stories](https://docs.google.com/document/d/1XNZIGA8Y0N9_wBHoouKlMSOtrS_yx-BXC4sOmEWHtNQ/edit)
 
-- [Product Backlog|Sprint Backlog|Burndown Chart](https://docs.google.com/spreadsheets/d/1rET_vsWB_XbuD6r-JmnVLcRb3BhbFYk5NgHHhY_IkeU/edit#gid=1087058270) 
+- [Product Backlog | Sprint Backlog | Burndown Chart](https://docs.google.com/spreadsheets/d/1rET_vsWB_XbuD6r-JmnVLcRb3BhbFYk5NgHHhY_IkeU/edit#gid=1087058270) 
 
 - [Design Documents](https://docs.google.com/spreadsheets/d/1jqjou5DTnLkL2ovpxtRFCv5KCFpTWw_sCjfMsjTmIUs/edit#gid=2124383652)
 
@@ -19,7 +19,7 @@ The purpose of this project is to create a device that can communicate using lig
 # Sprint 2
 - [Vision Statement](https://github.com/AFNV/COP4331_Project/blob/master/vision.md)
 
-- [Product Backlog, Sprint Backlog, Burndown Chart](https://docs.google.com/spreadsheets/d/1rET_vsWB_XbuD6r-JmnVLcRb3BhbFYk5NgHHhY_IkeU/edit#gid=1087058270) 
+- [Product Backlog | Sprint Backlog | Burndown Chart](https://docs.google.com/spreadsheets/d/1rET_vsWB_XbuD6r-JmnVLcRb3BhbFYk5NgHHhY_IkeU/edit#gid=1087058270) 
 
 - Requirements
 - Design Document
