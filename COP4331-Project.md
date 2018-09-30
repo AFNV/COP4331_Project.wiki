@@ -24,7 +24,8 @@ The purpose of this project is to create a device that can communicate using lig
 - Requirements
 - Design Document
 - Code
-- Test
+- Tests
+- Demonstration
 
 
 # Sprint 3
