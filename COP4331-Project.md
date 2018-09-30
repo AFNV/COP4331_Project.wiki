@@ -26,7 +26,8 @@ The purpose of this project is to create a device that can communicate using lig
 
 - [Code](https://github.com/AFNV/COP4331_Project/tree/master/Code)
 - Tests
-- Demonstration
+
+- [Demonstration](https://github.com/AFNV/COP4331_Project/wiki/Demonstration)
 
 
 # Sprint 3
