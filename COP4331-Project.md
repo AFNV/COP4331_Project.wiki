@@ -23,7 +23,8 @@ The purpose of this project is to create a device that can communicate using lig
 
 - Requirements
 - Design Document
-- Code
+
+- [Code](https://github.com/AFNV/COP4331_Project/tree/master/Code)
 - Tests
 - Demonstration
 
