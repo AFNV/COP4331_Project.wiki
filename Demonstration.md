@@ -18,3 +18,5 @@ In the following demonstration, we exhibit on Arduino board with a small breadbo
 -(1) LED 
 
 -Wire
+
+* Light Sensor + Button 
