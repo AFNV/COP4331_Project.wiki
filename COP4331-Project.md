@@ -12,9 +12,9 @@ The purpose of this project is to create a device that can communicate using lig
 
 - [Design Documents](https://docs.google.com/spreadsheets/d/1jqjou5DTnLkL2ovpxtRFCv5KCFpTWw_sCjfMsjTmIUs/edit#gid=2124383652)
 
-- [Code](https://github.com/AFNV/COP4331_Project/blob/master/morseCode.c)
+- [Code](https://github.com/AFNV/COP4331_Project/tree/master/Code)
 
-- [Test](https://github.com/AFNV/COP4331_Project/blob/master/Test/Morse%20Code%20Alphabet)
+- [Test](https://github.com/AFNV/COP4331_Project/tree/master/Test)
 
 # Sprint 2
 - [Vision Statement](https://github.com/AFNV/COP4331_Project/blob/master/vision.md)
