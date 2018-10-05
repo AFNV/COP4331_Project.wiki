@@ -8,8 +8,8 @@ In the following demonstration, we exhibit on Arduino board with a small breadbo
 -Wire
 
 -Arduino UNO board
-* [Light Sensor Alphabet Test](https://vimeo.com/292644026)
-* [Light Sensor Demo](https://vimeo.com/292590017)
+* [Light Sensor Test](https://vimeo.com/293559612)
+* [Morse Code Alphabet Test](https://vimeo.com/292644026)
 
 In the following demonstration, we exhibit on Arduino board with a small breadboard. We also have a phototransistor that will capture the light (morse code) and turn it into letters. We have also implemented two buttons to switch between reading (light sensor) or writing (LED) Morse code. Currently, at this stage, the LED is not yet fully functional, hope is to have it functioning in the third sprint. On the breadboard, we have added a:
 
