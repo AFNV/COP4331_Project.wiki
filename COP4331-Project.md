@@ -23,6 +23,9 @@ The purpose of this project is to create a device that can communicate using lig
 
 - Requirements
 - Design Document
+  - [UML Diagram](https://docs.google.com/spreadsheets/d/1jqjou5DTnLkL2ovpxtRFCv5KCFpTWw_sCjfMsjTmIUs/edit#gid=2124383652)
+  - Architecture Diagram
+  - Class Diagram 
 
 - [Code](https://github.com/AFNV/COP4331_Project/tree/master/Code)
 
