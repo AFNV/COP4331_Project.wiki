@@ -1,22 +1,37 @@
 # Demonstrations
-In the following demonstration, we exhibit on Arduino board with a small breadboard. We also have a phototransistor that will capture the light (morse code) and turn it into letters. On the breadboard, we have a 
+1. In the following demonstration, we exhibit on Arduino board with a small breadboard. We also have a phototransistor that will capture the light (morse code) and turn it into letters. On the breadboard, we have a 
 
--Phototransistor
+     - Phototransistor
 
--(1) 10k ohm resistor
+     - (1) 10k ohm resistor
 
--Wire
+     - Wire
 
--Arduino UNO board
-* [Light Sensor](https://vimeo.com/293559612)
-* [Morse Code Alphabet](https://vimeo.com/292644026)
+     - Arduino UNO board
 
-In the following demonstration, we exhibit on Arduino board with a small breadboard. We also have a phototransistor that will capture the light (morse code) and turn it into letters. We have also implemented two buttons to switch between reading (light sensor) or writing (LED) Morse code. Currently, at this stage, the LED is not yet fully functional, hope is to have it functioning in the third sprint. On the breadboard, we have added a:
+       [Light Sensor](https://vimeo.com/293559612) 
 
--(2) 10k ohm Resistors
+       [Morse Code Alphabet](https://vimeo.com/292644026)
 
--(1) LED 
+2.  In the following demonstration, we exhibit on Arduino board with a small breadboard. We also have a phototransistor that will capture the light (morse code) and turn it into letters. We have also implemented a button to turn on the light sensor:
 
--Wire
+    - (1) 10k ohm Resistors
 
-* [Light Sensor + Button](https://vimeo.com/293643220)
+    - (1) LED 
+
+    - Wire
+
+       [Light Sensor + Button](https://vimeo.com/293643220)
+
+3. In the following demonstration, we exhibit an LCD screen displaying the letter(s) that the sensor was able to convert from Morse code captured through a light.
+
+    - (1) LCD
+
+    - (1) 10k ohm Resistors
+
+    - (1) LED 
+
+    - Wire
+
+      Light Sensor + LCD
+
