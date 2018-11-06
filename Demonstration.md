@@ -9,6 +9,8 @@
 
      - Arduino UNO board
 
+     - breadboard
+
        [Light Sensor](https://vimeo.com/293559612) 
 
        [Morse Code Alphabet](https://vimeo.com/292644026)
@@ -17,9 +19,13 @@
 
     - (1) 10k ohm Resistors
 
-    - (1) LED 
+    - Phototransistor
+
+    - (1) Push Button
 
     - Wire
+
+    - Arduino UNO board
 
        [Light Sensor + Button](https://vimeo.com/293643220)
 
@@ -29,9 +35,26 @@
 
     - (1) 10k ohm Resistors
 
-    - (1) LED 
+    - Phototransistor
 
     - Wire
 
-      Light Sensor + LCD
+    - Arduino UNO board
+
+      [Light Sensor + LCD]
+
+4. In the following demonstration, we exhibit an LED that is programmed with an MSP430 board to emit a morse code message that is being sent via a keyboard. 
+
+    - LED
+
+    - Wire
+
+    - MSP430 board
+
+      [Transmitter LED device]
+
+5. In the following demonstration, we exhibit both the Transmitter and Reciever communicating with each other. 
+   - [Instruction Manual]()
+
+      [Transmitter and Receiver Demo]
 
