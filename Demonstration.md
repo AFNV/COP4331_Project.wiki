@@ -41,7 +41,7 @@
 
     - Arduino UNO board
 
-      [Light Sensor + LCD]
+      [Light Sensor + LCD](https://vimeo.com/299354298)
 
 4. In the following demonstration, we exhibit an LED that is programmed with an MSP430 board to emit a morse code message that is being sent via a keyboard. 
 
